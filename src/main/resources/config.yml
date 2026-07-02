@@ -1,0 +1,10 @@
+world:
+  name: 2dsurv
+  replace-on-startup: true
+bounds:
+  min-x: 0
+  max-x: 1
+generation:
+  surface-height-min: 60
+  surface-height-max: 72
+  enable-ores: true

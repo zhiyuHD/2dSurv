@@ -1,0 +1,6 @@
+name: 2dSurv
+version: '${version}'
+
+main: top.zhiyuhub.tdsurv
+api-version: '26.1'
+load: POSTWORLD
